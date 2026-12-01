@@ -1,8 +1,26 @@
-# TIL
+# 앱프로그래밍기초
 
-배운 내용을 과목별·주차별로 기록하고 복습하기 위한 저장소입니다.
+**학번:** 2023136106  
+**이름:** 노지우  
+**학기:** 2026학년도 2학기
 
-## 중간고사 내용 정리
+Flutter·Dart 기반 앱프로그래밍기초 수업의 강의 정리와 개인 프로젝트 요구사항을 관리하는 저장소입니다.
+
+## 앱프로그래밍기초 자료 바로가기
+
+- [주차별 강의 정리 전체 목차](./AppPro/README.md)
+- [스마트기기 정보 확인·비교 앱 — PRD](./AppPro/PRD.md)
+- [스마트기기 정보 확인·비교 앱 — 상세 PRD2](./AppPro/PRD2.md)
+- [중간고사 학습 정리](./AppPro/Midterm_Review.md)
+- [13주차 강의 학습 정리](./AppPro/Week13.md)
+
+> 현재는 저장소 분리 준비 단계입니다. 다른 과목의 기존 파일과 커밋 기록은 새 저장소로 안전하게 옮기기 전까지 그대로 유지합니다. 13주차 과제 제출은 아직 진행하지 않았습니다.
+
+---
+
+## 다른 과목 학습 자료 (새 저장소로 이관 전)
+
+### 중간고사 내용 정리
 
 - [앱프로그래밍기초 · 1~7주차](./AppPro/Midterm_Review.md)
 - [JAVA프로그래밍응용 · 2~6주차 핵심](./JAVA/Midterm_Review.md)
@@ -11,23 +29,7 @@
 
 ---
 
-## 앱프로그래밍기초
-- [스마트 기기 정보 통합 및 비교 앱 · PRD](./AppPro/README.md)
-- [1주차](./AppPro/Week01.md)
-- [2주차](./AppPro/Week02.md)
-- [3주차](./AppPro/Week03.md)
-- [4주차](./AppPro/Week04.md)
-- [5주차](./AppPro/Week05.md)
-- [6주차](./AppPro/Week06.md)
-- [7주차](./AppPro/Week07.md)
-- [9주차 · 개인 프로젝트 주제 선정과 분석](./AppPro/Week09.md)
-- [10주차 · PRD 작성과 개인 앱 첫 화면](./AppPro/Week10.md)
-- [11주차 · 상태·데이터 컨텍스트](./AppPro/Week11.md)
-- [12주차 · 개발 규칙·자동화와 Antigravity](./AppPro/Week12.md)
-- [13주차 · Flutter 테스트와 검사 워크플로](./AppPro/Week13.md)
-- [중간고사 내용 정리](./AppPro/Midterm_Review.md)
-
-## JAVA프로그래밍응용
+### JAVA프로그래밍응용
 - [1주차](./JAVA/Week01.md)
 - [2주차](./JAVA/Week02.md)
 - [3주차](./JAVA/Week03.md)
@@ -41,7 +43,7 @@
 - [13주차 · Eclipse와 SQLite JDBC·SQL 실습](./JAVA/Week13.md)
 - [중간고사 내용 정리](./JAVA/Midterm_Review.md)
 
-## 웹자바프로그래밍입문
+### 웹자바프로그래밍입문
 - [1장 · JSP 실행 원리와 환경](./WebJava/Chapter01.md)
 - [2장 · JSP 기초](./WebJava/Chapter02.md)
 - [3장 · Eclipse 설치](./WebJava/Chapter03.md)
@@ -60,6 +62,6 @@
 - [15장 · 커넥션 풀(Connection Pool)](./WebJava/Chapter15.md)
 - [중간고사 내용 정리](./WebJava/Midterm_Review.md)
 
-## Python프로그래밍
+### Python프로그래밍
 - [중간고사 내용 정리](./Python/Midterm_Review.md)
 - 주차별 원본 강의교안은 확인되지 않아 고정 공부하기 대화의 범위로 정리
