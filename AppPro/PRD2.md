@@ -1,9 +1,9 @@
 # 스마트기기 정보 확인·비교 앱 — 심층 제품 요구사항 정의서 (PRD2)
 
 > 문서 버전: 2.0 | 작성 기준: 2026-11-30 | 상태: **개발 기준안 / 구현 완료 보고서 아님**  
-> 원문: [`AppPro/PRD.md`](https://github.com/Hubble121/TIL/blob/main/AppPro/PRD.md)  
+> 원문: [`AppPro/PRD.md`](https://github.com/Hubble121/AppProgramming/blob/main/AppPro/PRD.md)  
 > 대상: Flutter + Dart 개인 프로젝트 / 삼성·애플 기기 정보 비교 서비스  
-> 담당 도구: Google Antigravity(개발 실행), GitHub `Hubble121/TIL`(PRD 관리)
+> 담당 도구: Google Antigravity(개발 실행), GitHub `Hubble121/AppProgramming`(PRD 관리)
 
 ---
 
@@ -357,8 +357,8 @@ project/
 ## 15. 다음 작업을 위한 입력 파일 및 참고 자료
 
 ### 필수 확인
-- GitHub 기존 PRD: [`AppPro/PRD.md`](https://github.com/Hubble121/TIL/blob/main/AppPro/PRD.md)
-- 본 PRD2: [`AppPro/PRD2.md`](https://github.com/Hubble121/TIL/blob/main/AppPro/PRD2.md)
+- GitHub 기존 PRD: [`AppPro/PRD.md`](https://github.com/Hubble121/AppProgramming/blob/main/AppPro/PRD.md)
+- 본 PRD2: [`AppPro/PRD2.md`](https://github.com/Hubble121/AppProgramming/blob/main/AppPro/PRD2.md)
 - 실제 **로컬** Flutter 프로젝트: `AGENTS.md`, `pubspec.yaml`, `analysis_options.yaml`, `lib/`, `test/`, `.agents/skills/`, `.agents/workflows/` (없는 경로는 없는 것으로 보고)
 - 최신 수집 데이터: 2026-11-30 가격 검토본 `products.json`, `specification_schema.json`, `products_compact.json` 및 `price_audit_report.md`
 
