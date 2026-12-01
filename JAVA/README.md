@@ -12,4 +12,5 @@
 - [10주차 · 키보드 이벤트와 Swing 컴포넌트 활용](./Week10.md)
 - [11주차 · 자바 스레드 기초와 동기화](./Week11.md)
 - [12주차 · 네트워크 프로그래밍과 채팅 실습](./Week12.md)
+- [13주차 · Eclipse와 SQLite JDBC·SQL 실습](./Week13.md)
 - [중간고사 내용 정리](./Midterm_Review.md)
