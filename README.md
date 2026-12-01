@@ -37,6 +37,7 @@
 - [10주차 · 키보드 이벤트와 Swing 컴포넌트 활용](./JAVA/Week10.md)
 - [11주차 · 자바 스레드 기초와 동기화](./JAVA/Week11.md)
 - [12주차 · 네트워크 프로그래밍과 채팅 실습](./JAVA/Week12.md)
+- [13주차 · Eclipse와 SQLite JDBC·SQL 실습](./JAVA/Week13.md)
 - [중간고사 내용 정리](./JAVA/Midterm_Review.md)
 
 ## 웹자바프로그래밍입문
@@ -54,6 +55,8 @@
 - [12장 · 서블릿과 MVC 컨트롤러](./WebJava/Chapter12.md)
 - [연습문제 풀이 · 총 9문제 (문제·코드 전체)](./WebJava/README.md)
 - [13장 · MVC 게시판](./WebJava/Chapter13.md)
+- [14장 · 게시판 페이지네이션](./WebJava/Chapter14.md)
+- [15장 · 커넥션 풀(Connection Pool)](./WebJava/Chapter15.md)
 - [중간고사 내용 정리](./WebJava/Midterm_Review.md)
 
 ## Python프로그래밍
