@@ -1,0 +1,27 @@
+제품 ID | 번들 파일 | 디코딩 크기(px) | SHA-256
+samsung_smartphone_galaxy_s25_ultra | official_samsung_smartphone_galaxy_s25_ultra_17.webp | (1194, 1202) | 0bae03a00ffea9e0d1a8fde95e28fdd14918e88d6be8ac1d614dee65cd299097
+samsung_smartphone_galaxy_s25_ultra | official_samsung_smartphone_galaxy_s25_ultra_18.webp | (574, 1202) | fe647e512172c1b2e54b68ad260bd07fa572fdb295ccde535b0f66f73dc6869f
+samsung_smartphone_galaxy_s25_ultra | official_samsung_smartphone_galaxy_s25_ultra_19.webp | (574, 1202) | bfecc7c38f09d2ea51cd58cadf96726d6b670c222e077d3262dc906fc5835322
+samsung_smartphone_galaxy_s24_ultra | official_samsung_smartphone_galaxy_s24_ultra_16.webp | (1196, 1202) | 53a34818020f6002c653fecea84ce474734a366ccb78ee60080eb684c741af1a
+samsung_tablet_galaxy_tab_s11_ultra | official_samsung_tablet_galaxy_tab_s11_ultra_20.webp | (1500, 1030) | d02550db637fa7ea34934017fe5a05997d58f3c31fdac634e9b433dc37e76be8
+samsung_laptop_galaxy_book5_pro | official_samsung_laptop_galaxy_book5_pro_21.webp | (1500, 1190) | 2e75363477e0d6c3392cdff9c159721020b1ec8ea1c6d2715072c168b4399222
+apple_smartphone_iphone_17e | official_apple_smartphone_iphone_17e.webp | (74, 132) | f3465b41a8ebf30c4755e96e6804e734337539f24634bee56127f37406e3ec07
+apple_smartphone_iphone_18_pro | official_apple_smartphone_iphone_18_pro.webp | (413, 497) | 8034ba83726402426963f04a0573f91a3a0d1644e539055a7b7dafe274c0a45a
+apple_smartphone_iphone_18_pro_max | official_apple_smartphone_iphone_18_pro_max.webp | (443, 541) | 8fb9e858b42d1c0aa315c02698adcab35276492b8740cbe87f6990363c7a5395
+apple_smartphone_iphone_duo | official_apple_smartphone_iphone_duo.webp | (398, 258) | 03474f62a6c0b5ef6b3b6b6335e66473b35a109466a063d9cc3436f279c5b7bb
+apple_smartphone_iphone_17 | official_apple_smartphone_iphone_17_12.webp | (923, 1500) | 075d7e670a876b9944a7531dcb901ac4f31a91b8678565fe5384ecfb1376a670
+apple_smartphone_iphone_17_pro | official_apple_smartphone_iphone_17_pro_13.webp | (1241, 1500) | 4ed106188c50c262700938a82abfe84943934a5c1821becd1aff9aee7029e457
+apple_smartphone_iphone_17_pro_max | official_apple_smartphone_iphone_17_pro_max_14.webp | (1203, 1500) | deca5790c191da104dc92b1861542951824e133c33c0e767305bd734807ddb83
+apple_smartphone_iphone_air | official_apple_smartphone_iphone_air_15.webp | (923, 1500) | 6a5b765a22d2d8a3600172d67023fb9125749fe76fa00eeca945695a442f0d33
+apple_smartphone_iphone_16 | official_apple_smartphone_iphone_16_09.webp | (1394, 1500) | dc357fe4a9dd8679f423d9893ba9b38a08ec271a009cbc35097a54425e3eac16
+apple_smartphone_iphone_16_pro | official_apple_smartphone_iphone_16_pro_10.webp | (1241, 1500) | 015b455439c4d3de12bc57b9c285776dc20173c8518fd5fcafa305ecf98aa84c
+apple_smartphone_iphone_16_pro_max | official_apple_smartphone_iphone_16_pro_max_11.webp | (1227, 1500) | 71123ea86a8d544c59e193409536bc7612e09050d4311e596e3e1e86b4eafc2d
+apple_smartphone_iphone_15 | official_apple_smartphone_iphone_15_05.webp | (1178, 1500) | 52b2afde57fbb997376eae494a4bb1384d7d53f421c85fc4cb5cb6f10d5d5639
+apple_smartphone_iphone_15_plus | official_apple_smartphone_iphone_15_plus_06.webp | (1160, 1500) | 085bc405045bab5dd3fa63c65a3a69246ae6529ede8e04ba15ba2bf1144a0e18
+apple_smartphone_iphone_15_pro | official_apple_smartphone_iphone_15_pro_07.webp | (1244, 1500) | a0f81a66fe2594ce2311f12453603b3856646fc430494991aa6a50d6c4d2ab11
+apple_smartphone_iphone_15_pro_max | official_apple_smartphone_iphone_15_pro_max_08.webp | (1237, 1500) | fe2e6b280d69659ad100845bf71b28fefd3edb1dcfbfd674a10f8c8c8fbc9554
+apple_smartphone_iphone_14 | official_apple_smartphone_iphone_14_01.webp | (1168, 1500) | 08adbeb75f94cfaa455fc5f417714cf1ab4c62bb6a8d491a22a4def3d1d24a59
+apple_smartphone_iphone_14_plus | official_apple_smartphone_iphone_14_plus_02.webp | (1140, 1500) | 354b48d6d51381d744ba95e0188f09d5850b2ba0e0697d37c2b4244f965fba94
+apple_smartphone_iphone_14_pro | official_apple_smartphone_iphone_14_pro_03.webp | (1245, 1500) | 6db447470d3f3103aee489a20aeb41d10489518da6fa06b06d3b41fd67f0df04
+apple_smartphone_iphone_14_pro_max | official_apple_smartphone_iphone_14_pro_max_04.webp | (1228, 1500) | ea5cf2bd97389e7051ba34faa56b19a84e6f0faf7b6df6c81b2e7e1268fdadc0
+25개 모두 디코딩 성공, 중복 내용·경로 없음.

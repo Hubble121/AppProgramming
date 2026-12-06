@@ -1,0 +1,81 @@
+$ flutter test --reporter expanded
+00:00 +0: loading /workspace/scratch/d84f9237e29a/project/test/catalog_model_test.dart
+00:00 +0: /workspace/scratch/d84f9237e29a/project/test/catalog_model_test.dart: 제품 데이터 모델 검증 제외 플래그를 가진 제품은 선택 대상에서 제외한다
+00:00 +1: /workspace/scratch/d84f9237e29a/project/test/catalog_model_test.dart: 제품 데이터 모델 유효 옵션에 대한 사양 overrides만 깊게 병합한다
+00:00 +2: /workspace/scratch/d84f9237e29a/project/test/catalog_model_test.dart: 제품 데이터 모델 알 수 없는 가격을 0원으로 표시하지 않는다
+00:00 +3: /workspace/scratch/d84f9237e29a/project/test/catalog_model_test.dart: 제품 데이터 모델 이름 검색에 다른 제조사/카테고리 제품이 섞이지 않는다
+00:00 +4: /workspace/scratch/d84f9237e29a/project/test/cost_math_test.dart: 사용자 입력 금액에서 회수액을 한번만 차감한다
+00:00 +5: /workspace/scratch/d84f9237e29a/project/test/cost_math_test.dart: 음수 입력은 거부한다
+00:00 +6: /workspace/scratch/d84f9237e29a/project/test/catalog_asset_test.dart: 실제 앱 assets 데이터 59개 / 표시 가능 58개 / 조사 후보 370개를 읽는다
+00:01 +7: /workspace/scratch/d84f9237e29a/project/test/catalog_asset_test.dart: 실제 JSON은 5개 카테고리, 두 제조사이며 중복 제품 ID가 없다
+00:01 +8: /workspace/scratch/d84f9237e29a/project/test/catalog_asset_test.dart: 370종은 제조사·카테고리별 전체 검색에 포함되고 중복되지 않는다
+00:01 +9: /workspace/scratch/d84f9237e29a/project/test/catalog_asset_test.dart: 실제 조사 단계 제품은 옵션·가격을 임의 생성하지 않는다
+00:01 +10: /workspace/scratch/d84f9237e29a/project/test/catalog_asset_test.dart: 370종 전체 대표 가격이 존재하며 검색가/기록가/추정가가 구분된다
+00:01 +11: /workspace/scratch/d84f9237e29a/project/test/catalog_asset_test.dart: 잘못된 JSON은 조용히 성공으로 처리하지 않는다
+00:01 +12: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: (setUpAll)
+00:01 +12: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 13주차 사례 1: 제품명과 제조사 및 종류가 일치한다
+00:02 +13: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 13주차 사례 1: 제품명과 제조사 및 종류가 일치한다
+00:02 +14: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 13주차 사례 1: 제품명과 제조사 및 종류가 일치한다
+00:02 +15: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 13주차 사례 1: 제품명과 제조사 및 종류가 일치한다
+00:02 +16: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 13주차 사례 1: 제품명과 제조사 및 종류가 일치한다
+00:02 +17: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 13주차 사례 1: 제품명과 제조사 및 종류가 일치한다
+00:02 +18: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 13주차 사례 1: 제품명과 제조사 및 종류가 일치한다
+관찰: Galaxy S26 Ultra / samsung / smartphone / 검색 결과 1개
+00:02 +19: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 13주차 사례 2: 빈 결과를 안내하고 전체 목록을 복구한다
+관찰: 검색 결과 107개 → 카드 0개 및 빈 상태 안내 → 검색 결과 107개
+00:03 +20: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 13주차 전환: 종류 및 제조사 변경 시 검색 상태가 초기화된다
+00:04 +21: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 제품 사진: 목록 첫 장과 상세의 세 장을 확인한다
+00:05 +22: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 통합 목록에 상세 2종과 조사 후보 1종이 중복 없이 보인다
+00:06 +23: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 마이페이지 찜 목록에서 같은 종류 두 기기를 비교한다
+00:07 +24: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 출시순과 가격순 선택값을 변경할 수 있다
+00:07 +25: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 제품 상세의 옵션은 실제 두 구성 사이에서만 변경된다
+
+Warning: A call to tap() with finder "Found 1 widget with text "512GB" (ignoring all but first): [
+  Text("512GB", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery, _ScrollableScope]),
+]" derived an Offset (Offset(266.0, 745.0)) that would not hit test on the specified widget.
+Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+Indeed, Offset(266.0, 745.0) is outside the bounds of the root of the render tree, Size(800.0, 600.0).
+The finder corresponds to this RenderBox: RenderParagraph#d9af4 relayoutBoundary=up19
+The hit test result at that offset is: HitTestResult(HitTestEntry<HitTestTarget>#90dd0(_ReusableRenderView#a7ed3), HitTestEntry<HitTestTarget>#ea6f9(<AutomatedTestWidgetsFlutterBinding>))
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2077:25)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1861:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1041:7)
+#3      main.<anonymous closure> (file:///workspace/scratch/d84f9237e29a/project/test/widget_test.dart:234:18)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:193:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1064:5)
+<asynchronous suspension>
+#6      StackZoneSpecification._registerCallback.<anonymous closure> (package:stack_trace/src/stack_zone_specification.dart:114:42)
+<asynchronous suspension>
+To silence this warning, pass "warnIfMissed: false" to "tap()".
+To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "2,000원": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///workspace/scratch/d84f9237e29a/project/test/widget_test.dart:237:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:193:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1064:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///workspace/scratch/d84f9237e29a/project/test/widget_test.dart line 237
+The test description was:
+  제품 상세의 옵션은 실제 두 구성 사이에서만 변경된다
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +25 -1: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: 제품 상세의 옵션은 실제 두 구성 사이에서만 변경된다 [E]
+  Test failed. See exception logs above.
+  The test description was: 제품 상세의 옵션은 실제 두 구성 사이에서만 변경된다
+  
+00:08 +25 -1: /workspace/scratch/d84f9237e29a/project/test/widget_test.dart: (tearDownAll)
+00:08 +25 -1: Some tests failed.
+exit=1

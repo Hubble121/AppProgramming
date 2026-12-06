@@ -1,0 +1,26 @@
+$ dart format --output=none --set-exit-if-changed lib test
+Changed lib/app.dart
+Changed lib/data/catalog_repository.dart
+Changed lib/models/catalog_models.dart
+Changed lib/models/product_media.dart
+Changed lib/screens/category_screen.dart
+Changed lib/screens/compare_screen.dart
+Changed lib/screens/cost_estimator_screen.dart
+Changed lib/screens/my_page_screen.dart
+Changed lib/screens/product_detail_screen.dart
+Changed lib/screens/product_list_screen.dart
+Changed lib/screens/research_screen.dart
+Changed lib/state/comparison_controller.dart
+Changed lib/state/user_collection_controller.dart
+Changed lib/utils/presentation.dart
+Changed lib/widgets/shared_widgets.dart
+Changed lib/widgets/spec_table.dart
+Changed lib/widgets/variant_picker.dart
+Changed test/catalog_asset_test.dart
+Changed test/catalog_model_test.dart
+Changed test/comparison_controller_test.dart
+Changed test/cost_math_test.dart
+Changed test/product_media_test.dart
+Changed test/widget_test.dart
+Formatted 28 files (23 changed) in 0.55 seconds.
+exit=1

@@ -1,0 +1,8 @@
+$ flutter test test/widget_test.dart --plain-name 13주차 사례 1 --reporter expanded
+00:00 +0: loading /workspace/scratch/d84f9237e29a/project/test/widget_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: 13주차 사례 1: 제품명과 제조사 및 종류가 일치한다
+관찰: Galaxy S26 Ultra / samsung / smartphone / 검색 결과 1개
+00:01 +1: (tearDownAll)
+00:01 +1: All tests passed!
+exit=0

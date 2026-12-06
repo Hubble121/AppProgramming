@@ -1,0 +1,3 @@
+$ flutter build windows
+"build windows" only supported on Windows hosts.
+exit=1

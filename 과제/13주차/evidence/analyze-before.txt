@@ -1,0 +1,17 @@
+$ flutter analyze
+Analyzing project...                                            
+
+warning • Unused import: '../models/catalog_models.dart' • lib/screens/compare_screen.dart:2:8 • unused_import
+  error • The named parameter 'initialValue' isn't defined • lib/screens/cost_estimator_screen.dart:46:13 • undefined_named_parameter
+  error • The named parameter 'initialValue' isn't defined • lib/screens/research_screen.dart:64:23 • undefined_named_parameter
+  error • The named parameter 'initialValue' isn't defined • lib/screens/research_screen.dart:77:23 • undefined_named_parameter
+   info • Statements in an if should be enclosed in a block • lib/state/comparison_controller.dart:21:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/state/comparison_controller.dart:48:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/state/comparison_controller.dart:50:7 • curly_braces_in_flow_control_structures
+   info • 'dart:html' is deprecated and shouldn't be used. Use package:web and dart:js_interop instead • lib/state/local_storage_web.dart:2:1 • deprecated_member_use
+   info • Don't use web-only libraries outside Flutter web plugins • lib/state/local_storage_web.dart:2:1 • avoid_web_libraries_in_flutter
+   info • Unnecessary braces in a string interpolation • lib/utils/presentation.dart:30:11 • unnecessary_brace_in_string_interps
+   info • Unnecessary braces in a string interpolation • test/widget_test.dart:136:21 • unnecessary_brace_in_string_interps
+
+11 issues found. (ran in 13.0s)
+exit=1

@@ -1,0 +1,15 @@
+=== 작성본 정적·데이터 QA (Flutter 실행 테스트 아님) ===
+원본 상세 제품: 59
+표시 가능 제품: 58
+기본 제외 제품: ['samsung_book6_pro_16']
+메인에 통합한 조사 제품: 370
+370종 가격 구분: {'estimated_demo': 275, 'previous_observation': 25, 'web_checked': 70}
+기존 상세 연결: 58
+검증 보류/조사 단계: 312
+기존 출처: 115
+기존 variant 구성: 218
+기존 가격 관측치: 128
+카테고리 분포: {'smartphone': 15, 'tablet': 12, 'earbuds': 12, 'smartwatch': 8, 'laptop': 11}
+Dart 소스·테스트 파일: 28
+필수 파일과 상대 import 검사: OK
+Flutter SDK 컴파일 · analyze · test: 미실행
